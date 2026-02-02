@@ -1,0 +1,15 @@
+C:\Users\anisb\Desktop\Anis_BETTAIEB\src\main\java\com\ple\MainApp.java
+C:\Users\anisb\Desktop\Anis_BETTAIEB\src\main\java\com\ple\model\Player.java
+C:\Users\anisb\Desktop\Anis_BETTAIEB\src\main\java\com\ple\nodes\NodeJob.java
+C:\Users\anisb\Desktop\Anis_BETTAIEB\src\main\java\com\ple\cleaning\DataCleaningJob.java
+C:\Users\anisb\Desktop\Anis_BETTAIEB\src\main\java\com\ple\stats\StatJob.java
+C:\Users\anisb\Desktop\Anis_BETTAIEB\src\main\java\com\ple\cleaning\CleanMapper.java
+C:\Users\anisb\Desktop\Anis_BETTAIEB\src\main\java\com\ple\utils\DeckUtils.java
+C:\Users\anisb\Desktop\Anis_BETTAIEB\src\main\java\com\ple\utils\WhitelistBuilder.java
+C:\Users\anisb\Desktop\Anis_BETTAIEB\src\main\java\com\ple\edges\EdgeJob.java
+C:\Users\anisb\Desktop\Anis_BETTAIEB\src\main\java\com\ple\model\GameRecord.java
+C:\Users\anisb\Desktop\Anis_BETTAIEB\src\main\java\com\ple\cleaning\UnifiedDedupReducer.java
+C:\Users\anisb\Desktop\Anis_BETTAIEB\src\main\java\com\ple\edges\EdgeMapper.java
+C:\Users\anisb\Desktop\Anis_BETTAIEB\src\main\java\com\ple\edges\EdgeReducer.java
+C:\Users\anisb\Desktop\Anis_BETTAIEB\src\main\java\com\ple\nodes\NodeReducer.java
+C:\Users\anisb\Desktop\Anis_BETTAIEB\src\main\java\com\ple\nodes\NodeMapper.java
